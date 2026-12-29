@@ -1,0 +1,6 @@
+labelled complexes on a subset of {1..5} (empty one included): 7580
+isomorphism classes of non-empty complexes: 208 ; by number of vertices: {1: 1, 2: 2, 3: 5, 4: 20, 5: 180}
+complexes whose minimal code misses a non-empty intersection of facets: 22
+  same as the 22 of Table 1, up to isomorphism: True
+  mandatory words of C21 recomputed but not in Table 1: ['34'] ; in Table 1 but not recomputed: []
+codes without local obstructions on these 22 complexes: 9640 (of which on the complex of C4: 4096); without C4: 5544; targets without C4: 3892

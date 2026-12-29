@@ -1,0 +1,22 @@
+C1: 68 realizations, 140 fat facets
+C2: 25 realizations, 59 fat facets
+C3: 19 realizations, 44 fat facets
+C5: 16 realizations, 49 fat facets
+C6: 60 realizations, 141 fat facets
+C7: 16 realizations, 54 fat facets
+C8: 4 realizations, 14 fat facets
+C9: 13 realizations, 39 fat facets
+C10: 13 realizations, 34 fat facets
+C11: 9 realizations, 33 fat facets
+C12: 36 realizations, 91 fat facets
+C13: 9 realizations, 34 fat facets
+C14: 13 realizations, 39 fat facets
+C15: 18 realizations, 41 fat facets
+C16: 8 realizations, 26 fat facets
+C17: 7 realizations, 30 fat facets
+C18: 6 realizations, 20 fat facets
+C19: 3 realizations, 7 fat facets
+C20: 16 realizations, 72 fat facets
+C21: 6 realizations, 28 fat facets
+C22: 7 realizations, 0 fat facets
+TOTAL: 372 realizations (by dimension {1: 2, 2: 353, 3: 17}), 995 fat facets: ALL AGREE

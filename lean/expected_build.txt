@@ -1,0 +1,11 @@
+✔ [8706/8712] Built C10Codes.Core (7.6s)
+ℹ [8710/8712] Replayed C10Codes.Axioms
+info: C10Codes/Axioms.lean:2:0: 'core_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: C10Codes/Axioms.lean:3:0: 'code_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: C10Codes/Axioms.lean:4:0: 'C10_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: C10Codes/Axioms.lean:5:0: 'C6_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: C10Codes/Axioms.lean:6:0: 'C15_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: C10Codes/Axioms.lean:7:0: 'triplet_iff_voisins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: C10Codes/Axioms.lean:8:0: 'add_subword' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: C10Codes/Axioms.lean:9:0: 'add_subwords' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8712 jobs).

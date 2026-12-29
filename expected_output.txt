@@ -1,0 +1,26 @@
+preliminary test: Liu's realization of C4 recovered by both computations; minimal codes C6, C10, C15 excluded by the prover
+C1: facets 123 124 145; codes 1024; targets 512: closed convex 512, not 0, undecided 0; realizations 68 (fat facets 140); codes of Cruz et al. recovered as convex 512/512
+C2: facets 134 135 234 12; codes 256; targets 128: closed convex 128, not 0, undecided 0; realizations 25 (fat facets 59); codes of Cruz et al. recovered as convex 128/128
+C3: facets 134 235 345 12; codes 256; targets 128: closed convex 128, not 0, undecided 0; realizations 19 (fat facets 44); codes of Cruz et al. recovered as convex 128/128
+C5: facets 123 124 145 234; codes 256; targets 192: closed convex 192, not 0, undecided 0; realizations 16 (fat facets 49); codes of Cruz et al. recovered as convex 64/64
+C6: facets 123 125 145 234; codes 1024; targets 768: closed convex 512, not 256, undecided 0; realizations 60 (fat facets 141); codes of Cruz et al. recovered as convex 256/256
+C7: facets 145 234 245 12 13; codes 128; targets 64: closed convex 64, not 0, undecided 0; realizations 16 (fat facets 54); codes of Cruz et al. recovered as convex 64/64
+C8: facets 135 145 235 12 34; codes 64; targets 32: closed convex 32, not 0, undecided 0; realizations 4 (fat facets 14); codes of Cruz et al. recovered as convex 32/32
+C9: facets 134 135 145 234 12; codes 128; targets 96: closed convex 96, not 0, undecided 0; realizations 13 (fat facets 39); codes of Cruz et al. recovered as convex 32/32
+C10: facets 134 135 234 245 12; codes 256; targets 192: closed convex 128, not 64, undecided 0; realizations 13 (fat facets 34); codes of Cruz et al. recovered as convex 64/64
+C11: facets 134 135 245 345 12; codes 64; targets 48: closed convex 48, not 0, undecided 0; realizations 9 (fat facets 33); codes of Cruz et al. recovered as convex 16/16
+C12: facets 123 124 125 134 345; codes 512; targets 384: closed convex 384, not 0, undecided 0; realizations 36 (fat facets 91); codes of Cruz et al. recovered as convex 128/128
+C13: facets 123 124 135 145 234; codes 64; targets 48: closed convex 48, not 0, undecided 0; realizations 9 (fat facets 34); codes of Cruz et al. recovered as convex 16/16
+C14: facets 123 124 125 145 234; codes 128; targets 64: closed convex 64, not 0, undecided 0; realizations 13 (fat facets 39); codes of Cruz et al. recovered as convex 64/64
+C15: facets 123 125 145 234 345; codes 1024; targets 992: closed convex 320, not 672, undecided 0; realizations 18 (fat facets 41); codes of Cruz et al. recovered as convex 32/32
+C16: facets 145 235 345 12 13 24; codes 64; targets 32: closed convex 32, not 0, undecided 0; realizations 8 (fat facets 26); codes of Cruz et al. recovered as convex 32/32
+C17: facets 145 234 235 245 12 13; codes 64; targets 48: closed convex 48, not 0, undecided 0; realizations 7 (fat facets 30); codes of Cruz et al. recovered as convex 16/16
+C18: facets 134 135 145 234 235 12; codes 32; targets 24: closed convex 24, not 0, undecided 0; realizations 6 (fat facets 20); codes of Cruz et al. recovered as convex 8/8
+C19: facets 134 135 234 245 345 12; codes 32; targets 16: closed convex 16, not 0, undecided 0; realizations 3 (fat facets 7); codes of Cruz et al. recovered as convex 16/16
+C20: facets 123 124 125 135 145 234; codes 128; targets 96: closed convex 96, not 0, undecided 0; realizations 16 (fat facets 72); codes of Cruz et al. recovered as convex 32/32
+C21: facets 123 124 125 145 234 345; codes 32; targets 24: closed convex 24, not 0, undecided 0; realizations 6 (fat facets 28); codes of Cruz et al. recovered as convex 8/8
+C22: facets 123 124 125 135 145 234 235; codes 8; targets 4: closed convex 4, not 0, undecided 0; realizations 7 (fat facets 0); codes of Cruz et al. recovered as convex 4/4
+TOTAL: 5544 codes on 21 complexes; 3892 targets: 2900 closed convex, 992 not, 0 undecided
+realizations checked: 372 (by dimension {1: 2, 2: 353, 3: 17}), fat facets checked: 995
+codes containing every intersection of facets: 1652 recovered as closed convex out of 1652
+consistency (no code both realized and excluded): yes (full check)

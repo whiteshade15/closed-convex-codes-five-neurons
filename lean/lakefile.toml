@@ -1,0 +1,16 @@
+name = "c10_codes"
+keywords = ["math"]
+defaultTargets = ["C10Codes"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "C10Codes"

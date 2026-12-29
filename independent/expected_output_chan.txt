@@ -1,0 +1,1 @@
+non closed convex codes covered by the criterion: 81 {'C6': 16, 'C10': 4, 'C15': 61} ; closed convex codes covered: 0

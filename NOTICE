@@ -1,0 +1,8 @@
+Closed convexity of neural codes on five neurons (complexes of Goldrup and Phillipson other than Delta(C4))
+Copyright 2026 Cyrus White (whiteshade15)
+
+No third-party code is included. The Lean project depends on Mathlib (Apache License 2.0), which is downloaded at build time.
+The list of simplicial complexes comes from Table 1 of S. A. Goldrup and K. Phillipson, arXiv:1909.09004v1,
+who credit C. Lienkaemper, A. Shiu and Z. Woodstock.
+
+The proofs and programs were produced with an AI assistant (Claude, by Anthropic).
