@@ -95,7 +95,7 @@ This is a local form of a statement made in [GJMS, Section 3.1], as a consequenc
 1. Part 1 and the "if" parts of Theorem 1 rest on a computation, not on a proof readable by hand: 372 realizations, checked by two programs, and their closure under the three operations of Section 4, which in this repository is computed by `verif.py` only.
 2. The list of 22 complexes comes from [GP], who take it from [LSW]; `independent/complexes5.py` recovers it by enumerating the non-empty simplicial complexes on at most five vertices (208 up to isomorphism, 180 of them on exactly five; the number 157 quoted in [GP] is that of the connected ones). In the entry C21 of Table 1 the mandatory word 34 seems to be misprinted as a second 45.
 3. No claim is made about embedding dimensions.
-4. Prior work: on 29 December 2026 we searched arXiv, Zenodo and OpenAlex and found no classification of these codes. That does not prove that none exists. We did not determine how many of the 992 codes follow from the rigid-structure criterion of [CJLRS, Theorem 4.12] or from the order-forcing method of [JLY].
+4. Prior work: on 29 December 2026 we searched arXiv, Zenodo and OpenAlex and found no classification of these codes. That does not prove that none exists. A manuscript of E. Magaña and K. Phillipson, *Classifying neural codes as closed or open convex*, is cited as in preparation (2021) in [RMS]; we could not find it and do not know what it contains. We did not determine how many of the 992 codes follow from the rigid-structure criterion of [CJLRS, Theorem 4.12] or from the order-forcing method of [JLY].
 5. [L] is an unrefereed preprint. It is used here only for statements about Δ(C4), not in any proof.
 
 ## References
@@ -108,6 +108,7 @@ This is a local form of a statement made in [GJMS, Section 3.1], as a consequenc
 - [JLY] R. A. Jeffs, C. Lienkaemper, N. Youngs, *Order-forcing in neural codes*, arXiv:2011.03572.
 - [L] W. Liu, *Sharp threshold for non-monotonicity of closed convexity and locally good non-convex neural codes*, arXiv:2612.03391v1.
 - [LSW] C. Lienkaemper, A. Shiu, Z. Woodstock, *Obstructions to convexity in neural codes*, arXiv:1509.03328v2.
+- [RMS] A. Ruys de Perez, L. F. Matusevich, A. Shiu, *Wheels: a new criterion for non-convexity of neural codes*, arXiv:2108.04995v2.
 - [W] C. White, *Closed convexity of the 4,096 neural codes with simplicial complex Δ(C4)*, https://github.com/whiteshade15/closed-convex-codes-delta-c4, 2026. AI-assisted, not refereed.
 
 [CGIK], [CJLRS], [GJMS], [GP] and [L] were read in their arXiv versions, not in their journal versions. [JLY] was only skimmed. [CGJ+] and [LSW] are cited through [GP] and [CGIK] and were not read.
